@@ -31,4 +31,9 @@ The link 'new resource' will display the resource builder. There is a drop down 
 
 Note that not all of the clinFHIR functionality is yet enabled - for example only base resource types can be selected (no profiles or extensions) and parking a resource won't work. These features will progressively be added.
 
+For more details, there is [a wiki page](https://clinfhir.atlassian.net/wiki/display/CLIN/Introduction) which is a wee bit out of date, and a number of [posts in FHIRBlog](http://fhirblog.com/category/clinfhir/)
+
+(but is fair to say that documentation lags behind development!
+
+
   
