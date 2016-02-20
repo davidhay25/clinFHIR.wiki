@@ -20,7 +20,8 @@ JavaScript files used by the sample creator (not the resource builder ).
 
 ## prTemplates
 HTML 'include' files that are used by the resource builder and are specific for each datatype. They are included by the renderProfile.html file.
- ## resourceBuilder
+
+## resourceBuilder
  The files used by the resource Builder directive.
   * *allResources.json* - a list of the base resources in fhir. Used when displaying the list of standard resource types  for a user to select. If 'reference' is true, then that indicates a resource type that is not referenced by a patient.
   * *confirmNewResource.html* - used when saving a new resource
