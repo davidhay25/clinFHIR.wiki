@@ -18,5 +18,4 @@ There is a need in the FHIR community for a component that can generate sample f
  2. Set up a simple HTTP server that will serve the files to a browser. On a mac, the file 'startServer.sh' will start up the python HTTP server that serves up pages on port 8000 by default
  3. In a browser, navigate to *http://localhost:8000/sampleCreator.html*
 
-# Local Usage
-As described above, this app is really targetted to 2 distinct sets of users.
+
