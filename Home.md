@@ -8,6 +8,9 @@ This project is an Angular 'Single Page Application' that has 3 main purposes (a
 
 There is an on-line version of the current release hosted [here](http://107.170.196.80/sampleCreator.html).
 
+[This link](http://fhirblog.com/category/clinfhir/) is to a number of posts in fhirblog.com that talks about talks about the clinFHIR tool.  A number of them also discuss the Resource Builder.
+
+
 ## Developers
 There is a need in the FHIR community for a component that can generate sample fhir resources from profiles - which are actually [StructureDefinition](http://hl7.org/fhir/structuredefinition.html) resources. These are useful for educational purposes, to help a profile designer understand what the conformant instances will look like, and to generate examples that are really helpful for other developers.
 
