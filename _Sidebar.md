@@ -1,5 +1,5 @@
 * [[Home]]
 * Using the Sample Generator
-  * [[The SampleGenerator UI]]
+  * [User Interface](The SampleGenerator Application)
 * Technical
   * [[Folder Layout]]
